@@ -1,0 +1,1 @@
+This website is impossible to radbile on a mobile desktop please sue a computer thankyou
